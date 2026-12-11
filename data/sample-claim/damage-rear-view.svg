@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+<svg id="rear-view" xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
   <title id="title">Vue arriere synthetique sans dommage notable</title>
   <desc id="desc">Vehicule vu de l'arriere avec une carrosserie intacte.</desc>
   <rect width="1200" height="700" fill="#f3f0e9"/>

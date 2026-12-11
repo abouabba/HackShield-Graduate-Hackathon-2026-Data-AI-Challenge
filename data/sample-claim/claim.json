@@ -17,6 +17,6 @@
     { "type": "image", "path": "damage-left-side.svg" },
     { "type": "image", "path": "damage-front-bumper.svg" },
     { "type": "image", "path": "damage-rear-view.svg" },
-    { "type": "pdf", "path": "repair-estimate.txt" }
+    { "type": "pdf", "path": "repair-estimate.pdf" }
   ]
 }

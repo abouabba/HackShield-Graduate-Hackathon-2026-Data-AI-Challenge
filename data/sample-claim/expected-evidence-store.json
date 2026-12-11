@@ -13,7 +13,7 @@
     {
       "evidence_id": "ev-pdf-estimate-amount",
       "source_type": "pdf",
-      "source_ref": "repair-estimate.txt#Montant total TTC",
+      "source_ref": "repair-estimate.pdf#page=1&line=5",
       "claim": "Le devis de reparation indique un montant de 1850 EUR TTC.",
       "confidence": 0.99,
       "attributes": { "amount_eur": 1850 }
@@ -45,7 +45,7 @@
     {
       "evidence_id": "ev-policy-collision-coverage",
       "source_type": "contract",
-      "source_ref": "policy-synthetic-001#dommages-collision",
+      "source_ref": "../synthetic-dataset/contracts/auto-policy-synthetic.md#clause-c-01---collision-damage",
       "claim": "La garantie dommages collision est active pour ce dossier.",
       "confidence": 0.95,
       "attributes": { "coverage": "dommages collision" }
