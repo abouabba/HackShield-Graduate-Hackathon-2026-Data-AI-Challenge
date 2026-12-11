@@ -1,33 +1,14 @@
-# Organisation du travail dans le depot central
+# Soumission HackShield E2
 
-## Acces necessaire
+L'équipe **CW9** soumet son projet sur la branche **BRANCH_CW9** de son fork
+[`abouabba/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge`](https://github.com/abouabba/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_CW9).
 
-Un depot public permet de cloner le code, mais ne permet pas de pousser une branche. Pour pousser directement dans `BendaoudHamza/Hackathon_src`, chaque equipe doit recevoir le role **Write** comme collaborateur GitHub. Il est recommande d'ajouter un seul representant GitHub par equipe.
+Selon le courriel de clarification des organisateurs du 9 décembre 2026,
+une seule copie du dépôt par équipe suffit. Le propriétaire du fork peut
+ajouter les membres de l'équipe comme collaborateurs sur ce fork. Le jury
+consulte la branche de soumission directement dans le fork.
 
-## Regle de branche
-
-Chaque equipe cree une branche depuis `main` :
-
-```powershell
-git clone https://github.com/BendaoudHamza/Hackathon_src.git
-cd Hackathon_src
-git checkout -b team-01
-```
-
-Puis elle publie sa branche :
-
-```powershell
-git add .
-git commit -m "Implement VeriClaim prototype"
-git push -u origin team-01
-```
-
-Les noms recommandes sont `team-01`, `team-02`, etc. Les equipes ne doivent pas pousser directement sur `main`.
-
-## Ce que l'organisateur doit verifier
-
-- le representant a accepte l'invitation GitHub ;
-- la branche de l'equipe existe sur le depot central ;
-- l'equipe a documente son lancement dans son README ;
-- aucune cle, donnee personnelle ou dataset interdit n'est pousse ;
-- les resultats sont fournis selon [RESULTS_EXPECTATIONS.md](RESULTS_EXPECTATIONS.md).
+La branche doit contenir le code, les instructions de lancement, les résultats
+des cas synthétiques et le rapport PDF. L'échéance communiquée est le
+**11 décembre 2026 à minuit**. L'accès en écriture au dépôt central est réservé
+aux organisateurs.

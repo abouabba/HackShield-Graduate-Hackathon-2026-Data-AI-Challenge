@@ -4,12 +4,24 @@ VeriClaim checks synthetic automobile insurance claims against a policy
 and repair estimate. Its single-page reviewer demo shows coverage,
 eligible payment, review routing and traceable source evidence.
 
+## Get the CW9 submission
+
+Clone the team's submission branch from the fork:
+
+```bash
+git clone --branch BRANCH_CW9 --single-branch https://github.com/abouabba/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge.git
+cd HackShield-Graduate-Hackathon-2026-Data-AI-Challenge
+```
+
+See [the submission instructions](COLLABORATION.md) for the fork and branch
+requirements.
+
 ## Docker demo
 
 With Docker Compose installed, run:
 
 ```bash
-make up VERICLAIM_PORT=8081
+docker compose up --build -d
 ```
 
 Open [VeriClaim](http://localhost:8081/). Select **CLM-SYN-001**, click
@@ -20,7 +32,7 @@ for the same claim ID. **Review details** shows the exact conflicting
 quote line and applicable clauses. See [the self-guided demo](demo/README.md).
 
 The Compose demo runs Python 3.13, FastAPI, React/Vite and Nginx.
-It requires no API key or local model. Use `make down` to stop it.
+It requires no API key or local model. Use `docker compose down` to stop it.
 
 ## Local development
 
@@ -56,5 +68,10 @@ measure expected synthetic behavior. They lack verified real-world fraud
 labels. TXT and selectable-text PDF are supported. OCR and vehicle-photo
 analysis are outside the v1 review flow.
 
-Only synthetic data belongs in the public submission. Keep credentials and
-the registration copy of the report private.
+## Environment and privacy
+
+The default Docker demo needs no `.env` file, credentials, or model download.
+For optional Ollama, see [the environment template](.env.example) and
+[the local-model instructions](backend/LLM.md). Write any local overrides in
+an ignored `.env` file or export them in your shell. Only synthetic data and
+the public report belong in the submission.
